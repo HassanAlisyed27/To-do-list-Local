@@ -1,0 +1,173 @@
+/* General styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #cd04ff;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+/* Heading */
+h1 {
+    font-size: 36px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+/* Input section */
+#input {
+    width: 75%;
+    padding: 12px;
+    background-color: #4e0063;
+    color: white;
+    border: 2px solid #f5e52b;
+    border-radius: 12px;
+    outline: none;
+    font-size: 16px;
+}
+
+#input::placeholder {
+    color: #d8b9df;
+}
+
+/* Add button */
+#btn {
+    padding: 12px 22px;
+    margin-left: 10px;
+    background-color: #4e0063;
+    color: white;
+    border: 2px solid #f5e52b;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#btn:hover {
+    background-color: #72008e;
+}
+
+/* Main task container */
+#output {
+    width: 100%;
+    height: 380px;
+    margin-top: 25px;
+    padding: 15px;
+
+    background-color: #4e0063;
+    border: 2px solid #f5e52b;
+    border-radius: 15px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* Individual todo item */
+.todo-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+
+    background-color: #650078;
+    border: 1px solid #a63bb7;
+    border-radius: 10px;
+}
+
+/* Task title */
+.todo-item h4 {
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+
+    min-width: 0;
+    overflow-wrap: anywhere;
+    margin: 0;
+}
+
+/* Edit and Delete buttons */
+.todo-item button {
+    padding: 8px 13px;
+    background-color: #4e0063;
+    color: white;
+
+    border: 1px solid #f5e52b;
+    border-radius: 7px;
+
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.todo-item button:hover {
+    background-color: #a000c4;
+}
+
+/* Reset button */
+#reset {
+    margin-top: 15px;
+    padding: 12px 22px;
+
+    background-color: #4e0063;
+    color: white;
+
+    border: 2px solid #f5e52b;
+    border-radius: 10px;
+
+    cursor: pointer;
+}
+
+#reset:hover {
+    background-color: #72008e;
+}
+
+/* Scrollbar styling */
+#output::-webkit-scrollbar {
+    width: 9px;
+}
+
+#output::-webkit-scrollbar-track {
+    background-color: #4e0063;
+    border-radius: 10px;
+}
+
+#output::-webkit-scrollbar-thumb {
+    background-color: #f5e52b;
+    border-radius: 10px;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    #input {
+        width: 100%;
+    }
+
+    #btn {
+        margin: 10px 0;
+    }
+
+    #output {
+        height: 350px;
+    }
+
+    .todo-item {
+        gap: 6px;
+        padding: 9px;
+    }
+
+    .todo-item button {
+        padding: 7px 9px;
+        font-size: 12px;
+    }
+}
